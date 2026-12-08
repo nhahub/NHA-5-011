@@ -1,25 +1,12 @@
-# raw transactions are large (do not push)
-data/raw/*
-!data/raw/.gitkeep
-
-# python / notebooks
+node_modules/
+dist/
 __pycache__/
-*.pyc
-.ipynb_checkpoints/
+*.py[cod]
+.pytest_cache/
 .venv/
-venv/
-.env
-
-# experiment tracking
-mlruns/
-mlflow.db
-
-# OS / editors
-.DS_Store
-.idea/
-.vscode/
-# deep learning local runs (not uploaded)
-deep learning/results/dryrun/
-deep learning/figures/dryrun/
-deep learning/results/run_*.log
-.venv-dl/
+.venv-models/
+.venv-rf/
+.env*
+!.env.example
+app/data/
+*.log

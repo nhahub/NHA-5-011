@@ -1,0 +1,6 @@
+{
+  "name": "CIRP — Customer Intelligence & Retention Platform",
+  "description": "AI-powered E-Commerce customer intelligence, churn prediction, RFM segmentation, and retention analytics platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

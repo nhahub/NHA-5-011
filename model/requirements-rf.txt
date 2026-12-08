@@ -1,0 +1,7 @@
+# Keep the read-only RF artifact in its recorded scikit-learn version.
+# Install in .venv-rf with Python 3.13, not the app's Python 3.14 environment.
+scikit-learn==1.7.2
+numpy==2.5.5
+scipy==1.18.1
+pandas==3.1.2
+joblib==1.6.0

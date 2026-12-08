@@ -1,0 +1,5 @@
+# Optional notebook/report visualization packages, not app runtime dependencies.
+# Use a separate research environment with the numerical packages appropriate
+# to the experiment; do not merge the three inference environments.
+matplotlib>=3.8
+seaborn>=0.13

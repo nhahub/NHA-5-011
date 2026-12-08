@@ -1,0 +1,9 @@
+# Final selected FT-Transformer runtime (.venv-models, Python 3.13).
+# Install the pinned CPU torch build first using the official CPU index;
+# see the root README. No TabNet dependency is needed by final_dl.json.
+numpy==2.5.5
+pandas==3.1.1
+scipy==1.18.1
+scikit-learn==1.9.1
+joblib==1.6.0
+torch==2.15.0

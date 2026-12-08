@@ -1,0 +1,24 @@
+# App worker runtime (.venv, verified with Python 3.14).
+# RF and DL MUST use their separate requirements/environment files.
+pandas==3.1.2
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.0
+joblib==1.6.0
+
+# Local invoice ingestion
+openpyxl==3.1.5
+xlrd==2.0.2
+
+# BG/NBD still requires the explicit artifact SHA-256 allowlist.
+lifetimes==0.11.3
+dill==0.4.1
+autograd==1.9.1
+mpmath==1.3.0
+
+# Test tools. Harmless at runtime: pytest is not imported by the app, and xlwt
+# is only used to generate legacy .xls fixtures in tests.
+pytest==9.2.0
+xlwt==1.3.0
+
+# Optional notebook visualization dependencies: ../research/requirements.txt.
